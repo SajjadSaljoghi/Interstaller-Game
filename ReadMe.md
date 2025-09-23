@@ -1,6 +1,11 @@
-# 🚀 Interstaller Game  
+# 🚀 Interstellar Game 
 
-**Interstaller Game** is a simple **2D space shooter** built with **Python (v3.7.9)** and **Pygame (v2.1.2)**.  
+
+![Interstellar Game - 1](screenshot/Interstellar-1.PNG)
+![Interstellar Game - 2](screenshot/Interstellar-2.PNG)
+
+
+**Interstellar Game** is a simple **2D space shooter** built with **Python (v3.7.9)** and **Pygame (v2.1.2)**.  
 You control a spaceship under attack by enemy fleets. Can you survive and destroy them all?  
 
 ---
